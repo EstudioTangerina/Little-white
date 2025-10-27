@@ -17,6 +17,8 @@ public class ElaraScript : MonoBehaviour
     public bool isAttacking;
     public int attackStep = 0; // Alterna entre os ataques
 
+    public GameObject InstructionsPanel;
+
     private void Awake()
     {
         _rigidbody = GetComponent<Rigidbody2D>();
@@ -30,6 +32,7 @@ public class ElaraScript : MonoBehaviour
             HandleAnimation();
             FlipSprite();
         }
+
     }
 
     private void FixedUpdate()
@@ -43,6 +46,11 @@ public class ElaraScript : MonoBehaviour
     public void OnMove(InputValue inputValue)
     {
         _moveInput = inputValue.Get<Vector2>();
+        if (_moveInput != Vector2.zero && InstructionsPanel != null && InstructionsPanel.activeSelf)
+        {
+            // ...então desative o painel.
+            InstructionsPanel.SetActive(false);
+        }
     }
 
     public void OnRun(InputValue inputValueRun)

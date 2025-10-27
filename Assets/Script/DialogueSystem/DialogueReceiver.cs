@@ -1,5 +1,5 @@
 // Arquivo: DialogueReceiver.cs
-// (VERSÃO FINAL COM ÁUDIO POR PERSONAGEM)
+// (VERSÃO COMPLETA com Áudio + Indicador de "Próximo")
 
 using UnityEngine;
 using TMPro;
@@ -8,50 +8,57 @@ using System.Collections.Generic;
 using System.Text.RegularExpressions;
 using System.Linq; 
 
-// --- MODIFICADO (Passo 1) ---
 [System.Serializable]
-public class CharacterProfile // Renomeado de CharacterColor
+public class CharacterProfile
 {
     public CharacterID character;
     public Color color = Color.white;
-    public AudioClip blipSound; // Novo campo para o som
+    public AudioClip blipSound; 
 }
 
 public class DialogueReceiver : MonoBehaviour
 {
+    [Header("Componentes de UI")]
     public TextMeshProUGUI dialogueText;
-    public KeyCode continueKey = KeyCode.Space;
     public RectTransform dialogueBoxTransform;
+    public GameObject nextIndicator; // Arraste a sua Seta/Ícone para aqui
     
-    // --- MODIFICADO (Passo 1) ---
-    // Renomeado para 'characterProfiles' para fazer mais sentido
-    public List<CharacterProfile> characterProfiles; 
+    [Header("Configurações de Input")]
+    public KeyCode continueKey = KeyCode.Space;
 
-    // --- VARIÁVEIS DE ÁUDIO (NOVAS) ---
-    public AudioSource dialogueAudioSource; // Arraste o seu AudioSource para aqui
-    public AudioClip defaultBlipSound;      // Um som "blip" padrão se o personagem não tiver um
-    public bool stopSoundOnPunctuation = true; // Para não fazer "blip" em espaços ou vírgulas
+    [Header("Configurações de Áudio")]
+    public AudioSource dialogueAudioSource; 
+    public AudioClip defaultBlipSound;      
+    public bool stopSoundOnPunctuation = true; 
+    
+    [Header("Perfis dos Personagens")]
+    public List<CharacterProfile> characterProfiles; 
     
     // --- Dicionários de Cache ---
     private Dictionary<CharacterID, Color> colorMap;
-    private Dictionary<CharacterID, AudioClip> soundMap; // NOVO
+    private Dictionary<CharacterID, AudioClip> soundMap; 
     
+    // --- Variáveis de Animação ---
     private int _frameCount;
     private const float WaveAmount = 0.1f;
     private const float WaveSpeed = 0.1f;
     private const float WaveSeparation = 20f;
     private const float DefaultShakeAmount = 1f;
     private readonly Dictionary<int, Vector3[]> _defaultShakeVertices = new Dictionary<int, Vector3[]>();
+    
+    // --- Controlo de Estado ---
     private bool isDialogueActive = false;
     
 
     void Awake()
     {
-        InitializeMaps(); // Renomeado de InitializeColorMap
+        InitializeMaps(); 
         if (dialogueText != null)
         {
             dialogueText.richText = true;
         }
+        // Garante que o indicador começa desligado
+        if (nextIndicator != null) nextIndicator.SetActive(false);
     }
 
     private void Update()
@@ -86,12 +93,16 @@ public class DialogueReceiver : MonoBehaviour
     public void StopDialogueAnimation()
     {
         isDialogueActive = false;
+        if (nextIndicator != null) nextIndicator.SetActive(false); // Esconde ao parar
         RestoreAllVertices();
         ClearDialogue(); 
     }
     
     public IEnumerator DisplayString(DialogueLine line, float speed)
     {
+        // Esconde o indicador no início de cada linha
+        if (nextIndicator != null) nextIndicator.SetActive(false);
+        
         RestoreAllVertices();
         dialogueText.text = string.Empty;
         dialogueText.ForceMeshUpdate(true); 
@@ -103,15 +114,13 @@ public class DialogueReceiver : MonoBehaviour
         Parse();
         dialogueText.ForceMeshUpdate(true); 
 
-        // --- LÓGICA DE COR E SOM (MODIFICADA) ---
+        // Define Cor e Som
         dialogueText.color = GetColorForCharacter(line.character);
-
-        AudioClip soundToPlay = defaultBlipSound; // Começa com o padrão
+        AudioClip soundToPlay = defaultBlipSound; 
         if (soundMap.TryGetValue(line.character, out AudioClip charSound))
         {
-            soundToPlay = charSound; // Troca pelo som específico do personagem
+            soundToPlay = charSound; 
         }
-        // ----------------------------------------
         
         if (line.character == CharacterID.Narrador)
             dialogueText.fontStyle = FontStyles.Italic;
@@ -121,19 +130,17 @@ public class DialogueReceiver : MonoBehaviour
         dialogueText.maxVisibleCharacters = 0; 
         
         int totalVisibleCharacters = dialogueText.textInfo.characterCount;
-        var textInfo = dialogueText.textInfo; // Pega a referência para o textInfo
+        var textInfo = dialogueText.textInfo; 
         int counter = 0;
 
         while (counter <= totalVisibleCharacters)
         {
             dialogueText.maxVisibleCharacters = counter;
             
-            // --- LÓGICA DE SOM (NOVA) ---
+            // Toca o som (lógica de áudio)
             if (counter > 0 && soundToPlay != null && dialogueAudioSource != null)
             {
                 bool playSound = true;
-                
-                // Verifica se o caracter atual é pontuação/espaço
                 if (stopSoundOnPunctuation && counter - 1 < textInfo.characterInfo.Length)
                 {
                     char c = textInfo.characterInfo[counter - 1].character;
@@ -142,23 +149,22 @@ public class DialogueReceiver : MonoBehaviour
                         playSound = false;
                     }
                 }
-                
                 if (playSound)
                 {
                     dialogueAudioSource.PlayOneShot(soundToPlay);
                 }
             }
-            // --- FIM DA LÓGICA DE SOM ---
             
             counter++;
             yield return new WaitForSeconds(speed);
         }
 
         dialogueText.maxVisibleCharacters = totalVisibleCharacters;
+        
+        // MOSTRA o indicador quando o typewriter termina
+        if (nextIndicator != null) nextIndicator.SetActive(true);
     }
 
-    // --- LÓGICA DE INPUT (MODIFICADA) ---
-    // (Corrigido o bug do "clique duplo")
     public IEnumerator WaitForPlayerInput()
     {
         // 1. Espera pelo primeiro clique
@@ -169,39 +175,43 @@ public class DialogueReceiver : MonoBehaviour
 
         // 2. O clique aconteceu. Verifica se o texto ainda está a aparecer
         bool isSkipping = (dialogueText.maxVisibleCharacters < dialogueText.textInfo.characterCount);
+        
+        // ESCONDE o indicador no primeiro clique
+        if (nextIndicator != null) nextIndicator.SetActive(false);
 
         if (isSkipping)
         {
             // 2a. O texto ESTÁ a aparecer. Completa-o...
             dialogueText.maxVisibleCharacters = dialogueText.textInfo.characterCount;
             
+            // ...e RE-MOSTRA o indicador, pois o jogador ainda precisa de clicar
+            if (nextIndicator != null) nextIndicator.SetActive(true);
+
             // ...e agora espera por um SEGUNDO clique
             while (!Input.GetKeyDown(continueKey))
             {
                 yield return null;
             }
+            
+            // ESCONDE o indicador no segundo clique
+            if (nextIndicator != null) nextIndicator.SetActive(false);
         }
 
-        // 2b. Se o texto JÁ ESTAVA completo, o 'if' é ignorado
-        // e o primeiro clique é suficiente para avançar.
-        
         yield return null; 
     }
 
-    // --- MODIFICADO ---
     private void InitializeMaps()
     {
-        if (colorMap != null) return; // Assume que se um mapa existe, o outro também
+        if (colorMap != null) return; 
         
         colorMap = new Dictionary<CharacterID, Color>();
-        soundMap = new Dictionary<CharacterID, AudioClip>(); // NOVO
+        soundMap = new Dictionary<CharacterID, AudioClip>(); 
         
-        if (characterProfiles == null) // Nome da lista atualizado
+        if (characterProfiles == null) 
         {
             characterProfiles = new List<CharacterProfile>();
         }
-
-        // Popula os dois dicionários
+        
         foreach (var profile in characterProfiles)
         {
             if (!colorMap.ContainsKey(profile.character))
