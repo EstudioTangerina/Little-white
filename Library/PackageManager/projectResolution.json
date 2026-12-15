@@ -1,156 +1,159 @@
 {
   "context": {
-    "projectPath": "D:/Github/Little-white/Packages",
-    "unityVersion": "6000.2.8f1"
+    "projectPath": "C:/Users/Bonifácio/Documents/GitHub/Little-white/Packages",
+    "unityVersion": "6000.6.3f1"
   },
   "inputs": [
-    "D:\\Github\\Little-white\\Packages\\manifest.json",
-    "D:\\Github\\Little-white\\Packages\\packages-lock.json",
-    "C:\\Program Files\\Unity\\Hub\\Editor\\6000.2.8f1\\Editor\\Data\\Resources\\PackageManager\\BuiltInPackages\\BuiltInPackagesCombined.sha1"
+    "C:\\Users\\Bonifácio\\Documents\\GitHub\\Little-white\\Packages\\manifest.json",
+    "C:\\Users\\Bonifácio\\Documents\\GitHub\\Little-white\\Packages\\packages-lock.json",
+    "C:\\Program Files\\Unity\\Hub\\Editor\\6000.6.3f1\\Editor\\Data\\Resources\\PackageManager\\BuiltInPackages\\BuiltInPackagesCombined.sha1"
   ],
   "outputs": {
-    "com.pandaroo.auto-rule-tile@https://gitlab.com/pandaroo-public/auto-rule-tile.git": {
-      "name": "com.pandaroo.auto-rule-tile",
-      "displayName": "Auto Rule Tile",
-      "resolvedPath": "D:\\Github\\Little-white\\Library\\PackageCache\\com.pandaroo.auto-rule-tile@2fa6eefd0905",
-      "fingerprint": "2fa6eefd0905090df76aba60aea2fede89db9b4b",
-      "version": "1.0.0",
-      "source": "git",
+    "com.unity.ai.assistant@2.23.0-pre.1": {
+      "name": "com.unity.ai.assistant",
+      "displayName": "Assistant",
+      "resolvedPath": "C:\\Users\\Bonifácio\\Documents\\GitHub\\Little-white\\Library\\PackageCache\\com.unity.ai.assistant@43cad7a9f577",
+      "fingerprint": "43cad7a9f577b4547cb89648ed26ce65934e65c5",
+      "editorCompatibility": "6000.0.60f1",
+      "version": "2.23.0-pre.1",
+      "source": "registry",
       "testable": false
     },
-    "com.stalengd.quickruletileeditor@https://github.com/stalengd/QuickRuleTileEditor.git": {
-      "name": "com.stalengd.quickruletileeditor",
-      "displayName": "Quick Rule Tile Editor",
-      "resolvedPath": "D:\\Github\\Little-white\\Library\\PackageCache\\com.stalengd.quickruletileeditor@756d26ab6649",
-      "fingerprint": "756d26ab66492ee1c335fb7edb6ae9a8cbac6924",
-      "editorCompatibility": "2021.1.0a1",
-      "version": "0.3.1",
-      "source": "git",
+    "com.unity.ai.inference@2.6.1": {
+      "name": "com.unity.ai.inference",
+      "displayName": "Sentis",
+      "resolvedPath": "C:\\Users\\Bonifácio\\Documents\\GitHub\\Little-white\\Library\\PackageCache\\com.unity.ai.inference@9a123aee5df7",
+      "fingerprint": "9a123aee5df7bf5c7b84e4fb3d46470e013f6a36",
+      "editorCompatibility": "6000.0.0a1",
+      "version": "2.6.1",
+      "source": "registry",
       "testable": false
     },
-    "com.unity.cinemachine@3.1.5": {
+    "com.unity.cinemachine@6.6.0": {
       "name": "com.unity.cinemachine",
       "displayName": "Cinemachine",
-      "resolvedPath": "D:\\Github\\Little-white\\Library\\PackageCache\\com.unity.cinemachine@5342685532bb",
-      "fingerprint": "5342685532bbf7fa5b3a314c0b7ddba04ff17eff",
-      "editorCompatibility": "2022.3.0a1",
-      "version": "3.1.5",
-      "source": "registry",
+      "resolvedPath": "C:\\Users\\Bonifácio\\Documents\\GitHub\\Little-white\\Library\\PackageCache\\com.unity.cinemachine@f53aa49b3acc",
+      "fingerprint": "f53aa49b3acc964ce8914671cef989414b1f26c8",
+      "version": "6.6.0",
+      "source": "builtin",
       "testable": false
     },
-    "com.unity.collab-proxy@2.9.3": {
+    "com.unity.collab-proxy@2.13.6": {
       "name": "com.unity.collab-proxy",
       "displayName": "Unity Version Control",
-      "resolvedPath": "D:\\Github\\Little-white\\Library\\PackageCache\\com.unity.collab-proxy@ab839cc7d2ad",
-      "fingerprint": "ab839cc7d2adf143e5378baf46edc31cbc5d84f7",
-      "editorCompatibility": "2021.3.0f1",
-      "version": "2.9.3",
+      "resolvedPath": "C:\\Users\\Bonifácio\\Documents\\GitHub\\Little-white\\Library\\PackageCache\\com.unity.collab-proxy@4628d2ba6ea4",
+      "fingerprint": "4628d2ba6ea45aaa16a8b78239d0f6f9c2176982",
+      "editorCompatibility": "6000.0.0a1",
+      "version": "2.13.6",
       "source": "registry",
       "testable": false
     },
-    "com.unity.feature.2d@2.0.1": {
+    "com.unity.feature.2d@2.0.2": {
       "name": "com.unity.feature.2d",
       "displayName": "2D",
-      "resolvedPath": "D:\\Github\\Little-white\\Library\\PackageCache\\com.unity.feature.2d@dd1ea8910f12",
-      "fingerprint": "dd1ea8910f12f021c166e8d0d78de44f1390ff6b",
-      "version": "2.0.1",
+      "resolvedPath": "C:\\Users\\Bonifácio\\Documents\\GitHub\\Little-white\\Library\\PackageCache\\com.unity.feature.2d@11724ae7e5b5",
+      "fingerprint": "11724ae7e5b5e94c46d262628a511d368b4c2106",
+      "version": "2.0.2",
       "source": "builtin",
       "testable": false
     },
     "com.unity.ide.rider@3.0.38": {
       "name": "com.unity.ide.rider",
       "displayName": "JetBrains Rider Editor",
-      "resolvedPath": "D:\\Github\\Little-white\\Library\\PackageCache\\com.unity.ide.rider@1f60b3138684",
+      "resolvedPath": "C:\\Users\\Bonifácio\\Documents\\GitHub\\Little-white\\Library\\PackageCache\\com.unity.ide.rider@1f60b3138684",
       "fingerprint": "1f60b3138684c97af67aa8d911b1632ba916d29d",
       "editorCompatibility": "2021.3.0a1",
       "version": "3.0.38",
       "source": "registry",
       "testable": false
     },
-    "com.unity.ide.visualstudio@2.0.23": {
+    "com.unity.ide.visualstudio@2.0.26": {
       "name": "com.unity.ide.visualstudio",
       "displayName": "Visual Studio Editor",
-      "resolvedPath": "D:\\Github\\Little-white\\Library\\PackageCache\\com.unity.ide.visualstudio@198cdf337d13",
-      "fingerprint": "198cdf337d13c83ca953581515630d66b779e92b",
-      "editorCompatibility": "2019.4.25f1",
-      "version": "2.0.23",
+      "resolvedPath": "C:\\Users\\Bonifácio\\Documents\\GitHub\\Little-white\\Library\\PackageCache\\com.unity.ide.visualstudio@a99d56dec63f",
+      "fingerprint": "a99d56dec63ffb3a911a5a9bce9b77ba862a601c",
+      "editorCompatibility": "2021.3.0a1",
+      "version": "2.0.26",
       "source": "registry",
       "testable": false
     },
-    "com.unity.inputsystem@1.14.2": {
+    "com.unity.inputsystem@1.20.0": {
       "name": "com.unity.inputsystem",
       "displayName": "Input System",
-      "resolvedPath": "D:\\Github\\Little-white\\Library\\PackageCache\\com.unity.inputsystem@be6c4fd0abf5",
-      "fingerprint": "be6c4fd0abf5b9b45f956b97294032a67f3c2f4d",
-      "editorCompatibility": "2021.3.0a1",
-      "version": "1.14.2",
+      "resolvedPath": "C:\\Users\\Bonifácio\\Documents\\GitHub\\Little-white\\Library\\PackageCache\\com.unity.inputsystem@7a4e1a2a8194",
+      "fingerprint": "7a4e1a2a81941121ffc0721a14009b46299dada1",
+      "editorCompatibility": "6000.0.0a1",
+      "version": "1.20.0",
       "source": "registry",
       "testable": false
     },
-    "com.unity.multiplayer.center@1.0.0": {
+    "com.unity.multiplayer.center@2.0.1": {
       "name": "com.unity.multiplayer.center",
       "displayName": "Multiplayer Center",
-      "resolvedPath": "D:\\Github\\Little-white\\Library\\PackageCache\\com.unity.multiplayer.center@f3fb577b3546",
-      "fingerprint": "f3fb577b3546594b97b8cc34307cd621f60f1c73",
-      "editorCompatibility": "6000.0.0a1",
-      "version": "1.0.0",
+      "resolvedPath": "C:\\Users\\Bonifácio\\Documents\\GitHub\\Little-white\\Library\\PackageCache\\com.unity.multiplayer.center@549886182930",
+      "fingerprint": "549886182930d71268e669c8cad270abe436405f",
+      "version": "2.0.1",
       "source": "builtin",
       "testable": false
     },
-    "com.unity.render-pipelines.universal@17.2.0": {
+    "com.unity.render-pipelines.universal@17.6.0": {
       "name": "com.unity.render-pipelines.universal",
       "displayName": "Universal Render Pipeline",
-      "resolvedPath": "D:\\Github\\Little-white\\Library\\PackageCache\\com.unity.render-pipelines.universal@cc5029882822",
-      "fingerprint": "cc5029882822888949acbe0057581e70118de646",
-      "editorCompatibility": "6000.2.0a1",
-      "version": "17.2.0",
+      "resolvedPath": "C:\\Users\\Bonifácio\\Documents\\GitHub\\Little-white\\Library\\PackageCache\\com.unity.render-pipelines.universal@327d93d1cbc8",
+      "fingerprint": "327d93d1cbc8d7adc3890050093d8c3ced103c5d",
+      "version": "17.6.0",
       "source": "builtin",
       "testable": false
     },
-    "com.unity.test-framework@1.6.0": {
+    "com.unity.test-framework@1.8.0": {
       "name": "com.unity.test-framework",
       "displayName": "Test Framework",
-      "resolvedPath": "D:\\Github\\Little-white\\Library\\PackageCache\\com.unity.test-framework@d97b7cd61ded",
-      "fingerprint": "d97b7cd61dedd05f0fbaa425a40bd39d098f5cfc",
-      "editorCompatibility": "6000.0.44f1",
-      "version": "1.6.0",
+      "resolvedPath": "C:\\Users\\Bonifácio\\Documents\\GitHub\\Little-white\\Library\\PackageCache\\com.unity.test-framework@80f691d4262b",
+      "fingerprint": "80f691d4262b2aaf0b537d8eaac07de186b094b1",
+      "version": "1.8.0",
       "source": "builtin",
       "testable": false
     },
-    "com.unity.timeline@1.8.9": {
+    "com.unity.timeline@6.6.0": {
       "name": "com.unity.timeline",
       "displayName": "Timeline",
-      "resolvedPath": "D:\\Github\\Little-white\\Library\\PackageCache\\com.unity.timeline@6b9e48457ddb",
-      "fingerprint": "6b9e48457ddb4f64813d77fd77efc79a8f3102ae",
-      "editorCompatibility": "2021.3.0a1",
-      "version": "1.8.9",
-      "source": "registry",
-      "testable": false
-    },
-    "com.unity.ugui@2.0.0": {
-      "name": "com.unity.ugui",
-      "displayName": "Unity UI",
-      "resolvedPath": "D:\\Github\\Little-white\\Library\\PackageCache\\com.unity.ugui@8d7885e629a4",
-      "fingerprint": "8d7885e629a4b7f3e0da1fac0e11357570b62bfe",
-      "editorCompatibility": "2019.2.0a1",
-      "version": "2.0.0",
+      "resolvedPath": "C:\\Users\\Bonifácio\\Documents\\GitHub\\Little-white\\Library\\PackageCache\\com.unity.timeline@c56d56b0070b",
+      "fingerprint": "c56d56b0070b3948146a9d1838d72ac8f3fb10c6",
+      "version": "6.6.0",
       "source": "builtin",
       "testable": false
     },
-    "com.unity.visualscripting@1.9.7": {
+    "com.unity.ugui@2.6.0": {
+      "name": "com.unity.ugui",
+      "displayName": "uGUI",
+      "resolvedPath": "C:\\Users\\Bonifácio\\Documents\\GitHub\\Little-white\\Library\\PackageCache\\com.unity.ugui@0727b404f3a0",
+      "fingerprint": "0727b404f3a0e044a73565dc8a9ee10fa68be22b",
+      "version": "2.6.0",
+      "source": "builtin",
+      "testable": false
+    },
+    "com.unity.visualscripting@1.9.12": {
       "name": "com.unity.visualscripting",
       "displayName": "Visual Scripting",
-      "resolvedPath": "D:\\Github\\Little-white\\Library\\PackageCache\\com.unity.visualscripting@6279e2b7c485",
-      "fingerprint": "6279e2b7c4858e56cca7f367cd38c49ef66778c9",
-      "editorCompatibility": "2021.3.0a1",
-      "version": "1.9.7",
+      "resolvedPath": "C:\\Users\\Bonifácio\\Documents\\GitHub\\Little-white\\Library\\PackageCache\\com.unity.visualscripting@4edfcc09512f",
+      "fingerprint": "4edfcc09512f786fe1a7f50476d320b36dab9676",
+      "editorCompatibility": "6000.0.0a1",
+      "version": "1.9.12",
       "source": "registry",
       "testable": false
     },
     "com.unity.modules.accessibility@1.0.0": {
       "name": "com.unity.modules.accessibility",
       "displayName": "Accessibility",
-      "resolvedPath": "C:\\Program Files\\Unity\\Hub\\Editor\\6000.2.8f1\\Editor\\Data\\Resources\\PackageManager\\BuiltInPackages\\com.unity.modules.accessibility",
+      "resolvedPath": "C:\\Users\\Bonifácio\\Documents\\GitHub\\Little-white\\Library\\PackageCache\\com.unity.modules.accessibility",
+      "version": "1.0.0",
+      "source": "builtin",
+      "testable": false
+    },
+    "com.unity.modules.adaptiveperformance@1.0.0": {
+      "name": "com.unity.modules.adaptiveperformance",
+      "displayName": "Adaptive Performance",
+      "resolvedPath": "C:\\Users\\Bonifácio\\Documents\\GitHub\\Little-white\\Library\\PackageCache\\com.unity.modules.adaptiveperformance",
       "version": "1.0.0",
       "source": "builtin",
       "testable": false
@@ -158,7 +161,7 @@
     "com.unity.modules.ai@1.0.0": {
       "name": "com.unity.modules.ai",
       "displayName": "AI",
-      "resolvedPath": "C:\\Program Files\\Unity\\Hub\\Editor\\6000.2.8f1\\Editor\\Data\\Resources\\PackageManager\\BuiltInPackages\\com.unity.modules.ai",
+      "resolvedPath": "C:\\Users\\Bonifácio\\Documents\\GitHub\\Little-white\\Library\\PackageCache\\com.unity.modules.ai",
       "version": "1.0.0",
       "source": "builtin",
       "testable": false
@@ -166,7 +169,7 @@
     "com.unity.modules.androidjni@1.0.0": {
       "name": "com.unity.modules.androidjni",
       "displayName": "Android JNI",
-      "resolvedPath": "C:\\Program Files\\Unity\\Hub\\Editor\\6000.2.8f1\\Editor\\Data\\Resources\\PackageManager\\BuiltInPackages\\com.unity.modules.androidjni",
+      "resolvedPath": "C:\\Users\\Bonifácio\\Documents\\GitHub\\Little-white\\Library\\PackageCache\\com.unity.modules.androidjni",
       "version": "1.0.0",
       "source": "builtin",
       "testable": false
@@ -174,7 +177,7 @@
     "com.unity.modules.animation@1.0.0": {
       "name": "com.unity.modules.animation",
       "displayName": "Animation",
-      "resolvedPath": "C:\\Program Files\\Unity\\Hub\\Editor\\6000.2.8f1\\Editor\\Data\\Resources\\PackageManager\\BuiltInPackages\\com.unity.modules.animation",
+      "resolvedPath": "C:\\Users\\Bonifácio\\Documents\\GitHub\\Little-white\\Library\\PackageCache\\com.unity.modules.animation",
       "version": "1.0.0",
       "source": "builtin",
       "testable": false
@@ -182,7 +185,7 @@
     "com.unity.modules.assetbundle@1.0.0": {
       "name": "com.unity.modules.assetbundle",
       "displayName": "Asset Bundle",
-      "resolvedPath": "C:\\Program Files\\Unity\\Hub\\Editor\\6000.2.8f1\\Editor\\Data\\Resources\\PackageManager\\BuiltInPackages\\com.unity.modules.assetbundle",
+      "resolvedPath": "C:\\Users\\Bonifácio\\Documents\\GitHub\\Little-white\\Library\\PackageCache\\com.unity.modules.assetbundle",
       "version": "1.0.0",
       "source": "builtin",
       "testable": false
@@ -190,7 +193,7 @@
     "com.unity.modules.audio@1.0.0": {
       "name": "com.unity.modules.audio",
       "displayName": "Audio",
-      "resolvedPath": "C:\\Program Files\\Unity\\Hub\\Editor\\6000.2.8f1\\Editor\\Data\\Resources\\PackageManager\\BuiltInPackages\\com.unity.modules.audio",
+      "resolvedPath": "C:\\Users\\Bonifácio\\Documents\\GitHub\\Little-white\\Library\\PackageCache\\com.unity.modules.audio",
       "version": "1.0.0",
       "source": "builtin",
       "testable": false
@@ -198,7 +201,7 @@
     "com.unity.modules.cloth@1.0.0": {
       "name": "com.unity.modules.cloth",
       "displayName": "Cloth",
-      "resolvedPath": "C:\\Program Files\\Unity\\Hub\\Editor\\6000.2.8f1\\Editor\\Data\\Resources\\PackageManager\\BuiltInPackages\\com.unity.modules.cloth",
+      "resolvedPath": "C:\\Users\\Bonifácio\\Documents\\GitHub\\Little-white\\Library\\PackageCache\\com.unity.modules.cloth",
       "version": "1.0.0",
       "source": "builtin",
       "testable": false
@@ -206,7 +209,7 @@
     "com.unity.modules.director@1.0.0": {
       "name": "com.unity.modules.director",
       "displayName": "Director",
-      "resolvedPath": "C:\\Program Files\\Unity\\Hub\\Editor\\6000.2.8f1\\Editor\\Data\\Resources\\PackageManager\\BuiltInPackages\\com.unity.modules.director",
+      "resolvedPath": "C:\\Users\\Bonifácio\\Documents\\GitHub\\Little-white\\Library\\PackageCache\\com.unity.modules.director",
       "version": "1.0.0",
       "source": "builtin",
       "testable": false
@@ -214,7 +217,7 @@
     "com.unity.modules.imageconversion@1.0.0": {
       "name": "com.unity.modules.imageconversion",
       "displayName": "Image Conversion",
-      "resolvedPath": "C:\\Program Files\\Unity\\Hub\\Editor\\6000.2.8f1\\Editor\\Data\\Resources\\PackageManager\\BuiltInPackages\\com.unity.modules.imageconversion",
+      "resolvedPath": "C:\\Users\\Bonifácio\\Documents\\GitHub\\Little-white\\Library\\PackageCache\\com.unity.modules.imageconversion",
       "version": "1.0.0",
       "source": "builtin",
       "testable": false
@@ -222,7 +225,7 @@
     "com.unity.modules.imgui@1.0.0": {
       "name": "com.unity.modules.imgui",
       "displayName": "IMGUI",
-      "resolvedPath": "C:\\Program Files\\Unity\\Hub\\Editor\\6000.2.8f1\\Editor\\Data\\Resources\\PackageManager\\BuiltInPackages\\com.unity.modules.imgui",
+      "resolvedPath": "C:\\Users\\Bonifácio\\Documents\\GitHub\\Little-white\\Library\\PackageCache\\com.unity.modules.imgui",
       "version": "1.0.0",
       "source": "builtin",
       "testable": false
@@ -230,7 +233,7 @@
     "com.unity.modules.jsonserialize@1.0.0": {
       "name": "com.unity.modules.jsonserialize",
       "displayName": "JSONSerialize",
-      "resolvedPath": "C:\\Program Files\\Unity\\Hub\\Editor\\6000.2.8f1\\Editor\\Data\\Resources\\PackageManager\\BuiltInPackages\\com.unity.modules.jsonserialize",
+      "resolvedPath": "C:\\Users\\Bonifácio\\Documents\\GitHub\\Little-white\\Library\\PackageCache\\com.unity.modules.jsonserialize",
       "version": "1.0.0",
       "source": "builtin",
       "testable": false
@@ -238,7 +241,7 @@
     "com.unity.modules.particlesystem@1.0.0": {
       "name": "com.unity.modules.particlesystem",
       "displayName": "Particle System",
-      "resolvedPath": "C:\\Program Files\\Unity\\Hub\\Editor\\6000.2.8f1\\Editor\\Data\\Resources\\PackageManager\\BuiltInPackages\\com.unity.modules.particlesystem",
+      "resolvedPath": "C:\\Users\\Bonifácio\\Documents\\GitHub\\Little-white\\Library\\PackageCache\\com.unity.modules.particlesystem",
       "version": "1.0.0",
       "source": "builtin",
       "testable": false
@@ -246,7 +249,7 @@
     "com.unity.modules.physics@1.0.0": {
       "name": "com.unity.modules.physics",
       "displayName": "Physics",
-      "resolvedPath": "C:\\Program Files\\Unity\\Hub\\Editor\\6000.2.8f1\\Editor\\Data\\Resources\\PackageManager\\BuiltInPackages\\com.unity.modules.physics",
+      "resolvedPath": "C:\\Users\\Bonifácio\\Documents\\GitHub\\Little-white\\Library\\PackageCache\\com.unity.modules.physics",
       "version": "1.0.0",
       "source": "builtin",
       "testable": false
@@ -254,7 +257,15 @@
     "com.unity.modules.physics2d@1.0.0": {
       "name": "com.unity.modules.physics2d",
       "displayName": "Physics 2D",
-      "resolvedPath": "C:\\Program Files\\Unity\\Hub\\Editor\\6000.2.8f1\\Editor\\Data\\Resources\\PackageManager\\BuiltInPackages\\com.unity.modules.physics2d",
+      "resolvedPath": "C:\\Users\\Bonifácio\\Documents\\GitHub\\Little-white\\Library\\PackageCache\\com.unity.modules.physics2d",
+      "version": "1.0.0",
+      "source": "builtin",
+      "testable": false
+    },
+    "com.unity.modules.physicscore2d@1.0.0": {
+      "name": "com.unity.modules.physicscore2d",
+      "displayName": "Physics Core 2D",
+      "resolvedPath": "C:\\Users\\Bonifácio\\Documents\\GitHub\\Little-white\\Library\\PackageCache\\com.unity.modules.physicscore2d",
       "version": "1.0.0",
       "source": "builtin",
       "testable": false
@@ -262,7 +273,7 @@
     "com.unity.modules.screencapture@1.0.0": {
       "name": "com.unity.modules.screencapture",
       "displayName": "Screen Capture",
-      "resolvedPath": "C:\\Program Files\\Unity\\Hub\\Editor\\6000.2.8f1\\Editor\\Data\\Resources\\PackageManager\\BuiltInPackages\\com.unity.modules.screencapture",
+      "resolvedPath": "C:\\Users\\Bonifácio\\Documents\\GitHub\\Little-white\\Library\\PackageCache\\com.unity.modules.screencapture",
       "version": "1.0.0",
       "source": "builtin",
       "testable": false
@@ -270,7 +281,7 @@
     "com.unity.modules.terrain@1.0.0": {
       "name": "com.unity.modules.terrain",
       "displayName": "Terrain",
-      "resolvedPath": "C:\\Program Files\\Unity\\Hub\\Editor\\6000.2.8f1\\Editor\\Data\\Resources\\PackageManager\\BuiltInPackages\\com.unity.modules.terrain",
+      "resolvedPath": "C:\\Users\\Bonifácio\\Documents\\GitHub\\Little-white\\Library\\PackageCache\\com.unity.modules.terrain",
       "version": "1.0.0",
       "source": "builtin",
       "testable": false
@@ -278,7 +289,15 @@
     "com.unity.modules.terrainphysics@1.0.0": {
       "name": "com.unity.modules.terrainphysics",
       "displayName": "Terrain Physics",
-      "resolvedPath": "C:\\Program Files\\Unity\\Hub\\Editor\\6000.2.8f1\\Editor\\Data\\Resources\\PackageManager\\BuiltInPackages\\com.unity.modules.terrainphysics",
+      "resolvedPath": "C:\\Users\\Bonifácio\\Documents\\GitHub\\Little-white\\Library\\PackageCache\\com.unity.modules.terrainphysics",
+      "version": "1.0.0",
+      "source": "builtin",
+      "testable": false
+    },
+    "com.unity.modules.tetgen@1.0.0": {
+      "name": "com.unity.modules.tetgen",
+      "displayName": "Tetgen",
+      "resolvedPath": "C:\\Users\\Bonifácio\\Documents\\GitHub\\Little-white\\Library\\PackageCache\\com.unity.modules.tetgen",
       "version": "1.0.0",
       "source": "builtin",
       "testable": false
@@ -286,7 +305,15 @@
     "com.unity.modules.tilemap@1.0.0": {
       "name": "com.unity.modules.tilemap",
       "displayName": "Tilemap",
-      "resolvedPath": "C:\\Program Files\\Unity\\Hub\\Editor\\6000.2.8f1\\Editor\\Data\\Resources\\PackageManager\\BuiltInPackages\\com.unity.modules.tilemap",
+      "resolvedPath": "C:\\Users\\Bonifácio\\Documents\\GitHub\\Little-white\\Library\\PackageCache\\com.unity.modules.tilemap",
+      "version": "1.0.0",
+      "source": "builtin",
+      "testable": false
+    },
+    "com.unity.modules.timelinefoundation@1.0.0": {
+      "name": "com.unity.modules.timelinefoundation",
+      "displayName": "Timeline Foundation",
+      "resolvedPath": "C:\\Users\\Bonifácio\\Documents\\GitHub\\Little-white\\Library\\PackageCache\\com.unity.modules.timelinefoundation",
       "version": "1.0.0",
       "source": "builtin",
       "testable": false
@@ -294,7 +321,7 @@
     "com.unity.modules.ui@1.0.0": {
       "name": "com.unity.modules.ui",
       "displayName": "UI",
-      "resolvedPath": "C:\\Program Files\\Unity\\Hub\\Editor\\6000.2.8f1\\Editor\\Data\\Resources\\PackageManager\\BuiltInPackages\\com.unity.modules.ui",
+      "resolvedPath": "C:\\Users\\Bonifácio\\Documents\\GitHub\\Little-white\\Library\\PackageCache\\com.unity.modules.ui",
       "version": "1.0.0",
       "source": "builtin",
       "testable": false
@@ -302,7 +329,7 @@
     "com.unity.modules.uielements@1.0.0": {
       "name": "com.unity.modules.uielements",
       "displayName": "UIElements",
-      "resolvedPath": "C:\\Program Files\\Unity\\Hub\\Editor\\6000.2.8f1\\Editor\\Data\\Resources\\PackageManager\\BuiltInPackages\\com.unity.modules.uielements",
+      "resolvedPath": "C:\\Users\\Bonifácio\\Documents\\GitHub\\Little-white\\Library\\PackageCache\\com.unity.modules.uielements",
       "version": "1.0.0",
       "source": "builtin",
       "testable": false
@@ -310,7 +337,7 @@
     "com.unity.modules.umbra@1.0.0": {
       "name": "com.unity.modules.umbra",
       "displayName": "Umbra",
-      "resolvedPath": "C:\\Program Files\\Unity\\Hub\\Editor\\6000.2.8f1\\Editor\\Data\\Resources\\PackageManager\\BuiltInPackages\\com.unity.modules.umbra",
+      "resolvedPath": "C:\\Users\\Bonifácio\\Documents\\GitHub\\Little-white\\Library\\PackageCache\\com.unity.modules.umbra",
       "version": "1.0.0",
       "source": "builtin",
       "testable": false
@@ -318,7 +345,7 @@
     "com.unity.modules.unityanalytics@1.0.0": {
       "name": "com.unity.modules.unityanalytics",
       "displayName": "Unity Analytics",
-      "resolvedPath": "C:\\Program Files\\Unity\\Hub\\Editor\\6000.2.8f1\\Editor\\Data\\Resources\\PackageManager\\BuiltInPackages\\com.unity.modules.unityanalytics",
+      "resolvedPath": "C:\\Users\\Bonifácio\\Documents\\GitHub\\Little-white\\Library\\PackageCache\\com.unity.modules.unityanalytics",
       "version": "1.0.0",
       "source": "builtin",
       "testable": false
@@ -326,7 +353,7 @@
     "com.unity.modules.unitywebrequest@1.0.0": {
       "name": "com.unity.modules.unitywebrequest",
       "displayName": "Unity Web Request",
-      "resolvedPath": "C:\\Program Files\\Unity\\Hub\\Editor\\6000.2.8f1\\Editor\\Data\\Resources\\PackageManager\\BuiltInPackages\\com.unity.modules.unitywebrequest",
+      "resolvedPath": "C:\\Users\\Bonifácio\\Documents\\GitHub\\Little-white\\Library\\PackageCache\\com.unity.modules.unitywebrequest",
       "version": "1.0.0",
       "source": "builtin",
       "testable": false
@@ -334,7 +361,7 @@
     "com.unity.modules.unitywebrequestassetbundle@1.0.0": {
       "name": "com.unity.modules.unitywebrequestassetbundle",
       "displayName": "Unity Web Request Asset Bundle",
-      "resolvedPath": "C:\\Program Files\\Unity\\Hub\\Editor\\6000.2.8f1\\Editor\\Data\\Resources\\PackageManager\\BuiltInPackages\\com.unity.modules.unitywebrequestassetbundle",
+      "resolvedPath": "C:\\Users\\Bonifácio\\Documents\\GitHub\\Little-white\\Library\\PackageCache\\com.unity.modules.unitywebrequestassetbundle",
       "version": "1.0.0",
       "source": "builtin",
       "testable": false
@@ -342,7 +369,7 @@
     "com.unity.modules.unitywebrequestaudio@1.0.0": {
       "name": "com.unity.modules.unitywebrequestaudio",
       "displayName": "Unity Web Request Audio",
-      "resolvedPath": "C:\\Program Files\\Unity\\Hub\\Editor\\6000.2.8f1\\Editor\\Data\\Resources\\PackageManager\\BuiltInPackages\\com.unity.modules.unitywebrequestaudio",
+      "resolvedPath": "C:\\Users\\Bonifácio\\Documents\\GitHub\\Little-white\\Library\\PackageCache\\com.unity.modules.unitywebrequestaudio",
       "version": "1.0.0",
       "source": "builtin",
       "testable": false
@@ -350,7 +377,7 @@
     "com.unity.modules.unitywebrequesttexture@1.0.0": {
       "name": "com.unity.modules.unitywebrequesttexture",
       "displayName": "Unity Web Request Texture",
-      "resolvedPath": "C:\\Program Files\\Unity\\Hub\\Editor\\6000.2.8f1\\Editor\\Data\\Resources\\PackageManager\\BuiltInPackages\\com.unity.modules.unitywebrequesttexture",
+      "resolvedPath": "C:\\Users\\Bonifácio\\Documents\\GitHub\\Little-white\\Library\\PackageCache\\com.unity.modules.unitywebrequesttexture",
       "version": "1.0.0",
       "source": "builtin",
       "testable": false
@@ -358,7 +385,15 @@
     "com.unity.modules.unitywebrequestwww@1.0.0": {
       "name": "com.unity.modules.unitywebrequestwww",
       "displayName": "Unity Web Request WWW",
-      "resolvedPath": "C:\\Program Files\\Unity\\Hub\\Editor\\6000.2.8f1\\Editor\\Data\\Resources\\PackageManager\\BuiltInPackages\\com.unity.modules.unitywebrequestwww",
+      "resolvedPath": "C:\\Users\\Bonifácio\\Documents\\GitHub\\Little-white\\Library\\PackageCache\\com.unity.modules.unitywebrequestwww",
+      "version": "1.0.0",
+      "source": "builtin",
+      "testable": false
+    },
+    "com.unity.modules.vectorgraphics@1.0.0": {
+      "name": "com.unity.modules.vectorgraphics",
+      "displayName": "Vector Graphics",
+      "resolvedPath": "C:\\Users\\Bonifácio\\Documents\\GitHub\\Little-white\\Library\\PackageCache\\com.unity.modules.vectorgraphics",
       "version": "1.0.0",
       "source": "builtin",
       "testable": false
@@ -366,7 +401,7 @@
     "com.unity.modules.vehicles@1.0.0": {
       "name": "com.unity.modules.vehicles",
       "displayName": "Vehicles",
-      "resolvedPath": "C:\\Program Files\\Unity\\Hub\\Editor\\6000.2.8f1\\Editor\\Data\\Resources\\PackageManager\\BuiltInPackages\\com.unity.modules.vehicles",
+      "resolvedPath": "C:\\Users\\Bonifácio\\Documents\\GitHub\\Little-white\\Library\\PackageCache\\com.unity.modules.vehicles",
       "version": "1.0.0",
       "source": "builtin",
       "testable": false
@@ -374,15 +409,7 @@
     "com.unity.modules.video@1.0.0": {
       "name": "com.unity.modules.video",
       "displayName": "Video",
-      "resolvedPath": "C:\\Program Files\\Unity\\Hub\\Editor\\6000.2.8f1\\Editor\\Data\\Resources\\PackageManager\\BuiltInPackages\\com.unity.modules.video",
-      "version": "1.0.0",
-      "source": "builtin",
-      "testable": false
-    },
-    "com.unity.modules.vr@1.0.0": {
-      "name": "com.unity.modules.vr",
-      "displayName": "VR",
-      "resolvedPath": "C:\\Program Files\\Unity\\Hub\\Editor\\6000.2.8f1\\Editor\\Data\\Resources\\PackageManager\\BuiltInPackages\\com.unity.modules.vr",
+      "resolvedPath": "C:\\Users\\Bonifácio\\Documents\\GitHub\\Little-white\\Library\\PackageCache\\com.unity.modules.video",
       "version": "1.0.0",
       "source": "builtin",
       "testable": false
@@ -390,7 +417,7 @@
     "com.unity.modules.wind@1.0.0": {
       "name": "com.unity.modules.wind",
       "displayName": "Wind",
-      "resolvedPath": "C:\\Program Files\\Unity\\Hub\\Editor\\6000.2.8f1\\Editor\\Data\\Resources\\PackageManager\\BuiltInPackages\\com.unity.modules.wind",
+      "resolvedPath": "C:\\Users\\Bonifácio\\Documents\\GitHub\\Little-white\\Library\\PackageCache\\com.unity.modules.wind",
       "version": "1.0.0",
       "source": "builtin",
       "testable": false
@@ -398,7 +425,7 @@
     "com.unity.modules.xr@1.0.0": {
       "name": "com.unity.modules.xr",
       "displayName": "XR",
-      "resolvedPath": "C:\\Program Files\\Unity\\Hub\\Editor\\6000.2.8f1\\Editor\\Data\\Resources\\PackageManager\\BuiltInPackages\\com.unity.modules.xr",
+      "resolvedPath": "C:\\Users\\Bonifácio\\Documents\\GitHub\\Little-white\\Library\\PackageCache\\com.unity.modules.xr",
       "version": "1.0.0",
       "source": "builtin",
       "testable": false
@@ -406,7 +433,7 @@
     "com.unity.modules.subsystems@1.0.0": {
       "name": "com.unity.modules.subsystems",
       "displayName": "Subsystems",
-      "resolvedPath": "C:\\Program Files\\Unity\\Hub\\Editor\\6000.2.8f1\\Editor\\Data\\Resources\\PackageManager\\BuiltInPackages\\com.unity.modules.subsystems",
+      "resolvedPath": "C:\\Users\\Bonifácio\\Documents\\GitHub\\Little-white\\Library\\PackageCache\\com.unity.modules.subsystems",
       "version": "1.0.0",
       "source": "builtin",
       "testable": false
@@ -414,229 +441,258 @@
     "com.unity.modules.hierarchycore@1.0.0": {
       "name": "com.unity.modules.hierarchycore",
       "displayName": "Hierarchy Core",
-      "resolvedPath": "C:\\Program Files\\Unity\\Hub\\Editor\\6000.2.8f1\\Editor\\Data\\Resources\\PackageManager\\BuiltInPackages\\com.unity.modules.hierarchycore",
+      "resolvedPath": "C:\\Users\\Bonifácio\\Documents\\GitHub\\Little-white\\Library\\PackageCache\\com.unity.modules.hierarchycore",
       "version": "1.0.0",
       "source": "builtin",
       "testable": false
     },
-    "com.unity.ext.nunit@2.0.5": {
+    "com.unity.ext.nunit@2.1.0": {
       "name": "com.unity.ext.nunit",
       "displayName": "Custom NUnit",
-      "resolvedPath": "D:\\Github\\Little-white\\Library\\PackageCache\\com.unity.ext.nunit@031a54704bff",
-      "fingerprint": "031a54704bffe39e6a0324909f8eaa4565bdebf2",
-      "editorCompatibility": "2019.4.0a1",
-      "version": "2.0.5",
+      "resolvedPath": "C:\\Users\\Bonifácio\\Documents\\GitHub\\Little-white\\Library\\PackageCache\\com.unity.ext.nunit@0198eae3b53e",
+      "fingerprint": "0198eae3b53e4b243332e89e4af7bd396715ad55",
+      "version": "2.1.0",
       "source": "builtin",
       "testable": false
     },
-    "com.unity.render-pipelines.core@17.2.0": {
+    "com.unity.render-pipelines.core@17.6.0": {
       "name": "com.unity.render-pipelines.core",
       "displayName": "Scriptable Render Pipeline Core",
-      "resolvedPath": "D:\\Github\\Little-white\\Library\\PackageCache\\com.unity.render-pipelines.core@60896ea171dc",
-      "fingerprint": "60896ea171dc0049b26431ae9ee0874b75195820",
-      "editorCompatibility": "6000.2.0a1",
-      "version": "17.2.0",
+      "resolvedPath": "C:\\Users\\Bonifácio\\Documents\\GitHub\\Little-white\\Library\\PackageCache\\com.unity.render-pipelines.core@02d75770e4b3",
+      "fingerprint": "02d75770e4b3ada4f020a106bcc58499ecece1fe",
+      "version": "17.6.0",
       "source": "builtin",
       "testable": false
     },
-    "com.unity.shadergraph@17.2.0": {
+    "com.unity.shadergraph@17.6.0": {
       "name": "com.unity.shadergraph",
       "displayName": "Shader Graph",
-      "resolvedPath": "D:\\Github\\Little-white\\Library\\PackageCache\\com.unity.shadergraph@2c9221ffedf4",
-      "fingerprint": "2c9221ffedf48eb0ff60df53ff79906f97dc3713",
-      "editorCompatibility": "6000.2.0a1",
-      "version": "17.2.0",
+      "resolvedPath": "C:\\Users\\Bonifácio\\Documents\\GitHub\\Little-white\\Library\\PackageCache\\com.unity.shadergraph@1dd0fd24b57e",
+      "fingerprint": "1dd0fd24b57e1d676da169fe483cc31a10d8b54c",
+      "version": "17.6.0",
       "source": "builtin",
       "testable": false
     },
-    "com.unity.render-pipelines.universal-config@17.0.3": {
+    "com.unity.render-pipelines.universal-config@17.6.0": {
       "name": "com.unity.render-pipelines.universal-config",
       "displayName": "Universal Render Pipeline Config",
-      "resolvedPath": "D:\\Github\\Little-white\\Library\\PackageCache\\com.unity.render-pipelines.universal-config@8dc1aab4af1d",
-      "fingerprint": "8dc1aab4af1d718781689a36ed5231a35ad1a524",
-      "editorCompatibility": "6000.0.0a1",
-      "version": "17.0.3",
+      "resolvedPath": "C:\\Users\\Bonifácio\\Documents\\GitHub\\Little-white\\Library\\PackageCache\\com.unity.render-pipelines.universal-config@561422b74439",
+      "fingerprint": "561422b74439f8598f45a82c4935ca6f1d86f212",
+      "version": "17.6.0",
       "source": "builtin",
       "testable": false
     },
-    "com.unity.2d.animation@12.0.2": {
+    "com.unity.2d.animation@16.0.1": {
       "name": "com.unity.2d.animation",
       "displayName": "2D Animation",
-      "resolvedPath": "D:\\Github\\Little-white\\Library\\PackageCache\\com.unity.2d.animation@34e0443c58ed",
-      "fingerprint": "34e0443c58ed65e66d21023245d2862e066ab2e7",
-      "editorCompatibility": "6000.2.0b4",
-      "version": "12.0.2",
+      "resolvedPath": "C:\\Users\\Bonifácio\\Documents\\GitHub\\Little-white\\Library\\PackageCache\\com.unity.2d.animation@899988b542b9",
+      "fingerprint": "899988b542b9740a071c9596bc865d47abdf03d7",
+      "editorCompatibility": "6000.6.0a1",
+      "version": "16.0.1",
       "source": "registry",
       "testable": false
     },
-    "com.unity.2d.pixel-perfect@5.1.0": {
+    "com.unity.2d.pixel-perfect@6.0.0": {
       "name": "com.unity.2d.pixel-perfect",
       "displayName": "2D Pixel Perfect",
-      "resolvedPath": "D:\\Github\\Little-white\\Library\\PackageCache\\com.unity.2d.pixel-perfect@2f2037a56bf7",
-      "fingerprint": "2f2037a56bf7822af81e9898037a0aac12686533",
-      "editorCompatibility": "2021.3.0a1",
-      "version": "5.1.0",
+      "resolvedPath": "C:\\Users\\Bonifácio\\Documents\\GitHub\\Little-white\\Library\\PackageCache\\com.unity.2d.pixel-perfect@a860cb24a0cc",
+      "fingerprint": "a860cb24a0ccd3450cfd7a009b379fa98c353b6f",
+      "editorCompatibility": "6000.5.0a7",
+      "version": "6.0.0",
       "source": "registry",
       "testable": false
     },
-    "com.unity.2d.psdimporter@11.0.1": {
+    "com.unity.2d.psdimporter@15.0.1": {
       "name": "com.unity.2d.psdimporter",
       "displayName": "2D PSD Importer",
-      "resolvedPath": "D:\\Github\\Little-white\\Library\\PackageCache\\com.unity.2d.psdimporter@0adcab25a8fd",
-      "fingerprint": "0adcab25a8fd3537d5829f344f6e2aa236d0cf8e",
-      "editorCompatibility": "6000.2.0a10",
-      "version": "11.0.1",
+      "resolvedPath": "C:\\Users\\Bonifácio\\Documents\\GitHub\\Little-white\\Library\\PackageCache\\com.unity.2d.psdimporter@e02a9153d8d9",
+      "fingerprint": "e02a9153d8d9c38fb9fb158b2bb7bca00e309777",
+      "editorCompatibility": "6000.6.0a7",
+      "version": "15.0.1",
       "source": "registry",
       "testable": false
     },
     "com.unity.2d.sprite@1.0.0": {
       "name": "com.unity.2d.sprite",
       "displayName": "2D Sprite",
-      "resolvedPath": "D:\\Github\\Little-white\\Library\\PackageCache\\com.unity.2d.sprite@331abd9a1e2f",
-      "fingerprint": "331abd9a1e2ff424a1ef2626e16936071ab7ce3d",
-      "editorCompatibility": "2019.2.0a1",
+      "resolvedPath": "C:\\Users\\Bonifácio\\Documents\\GitHub\\Little-white\\Library\\PackageCache\\com.unity.2d.sprite@26bcb5e737a2",
+      "fingerprint": "26bcb5e737a25a70ae7074ae3536fa84e9b09aa2",
       "version": "1.0.0",
       "source": "builtin",
       "testable": false
     },
-    "com.unity.2d.spriteshape@12.0.1": {
+    "com.unity.2d.spriteshape@16.0.0": {
       "name": "com.unity.2d.spriteshape",
       "displayName": "2D SpriteShape",
-      "resolvedPath": "D:\\Github\\Little-white\\Library\\PackageCache\\com.unity.2d.spriteshape@1d246726c231",
-      "fingerprint": "1d246726c2316e2e6dd7d2aefba54ec6640affa9",
-      "editorCompatibility": "6000.2.0a10",
-      "version": "12.0.1",
+      "resolvedPath": "C:\\Users\\Bonifácio\\Documents\\GitHub\\Little-white\\Library\\PackageCache\\com.unity.2d.spriteshape@42798c9d35d3",
+      "fingerprint": "42798c9d35d3d83466a6eac06e49b1c4284e0514",
+      "editorCompatibility": "6000.6.0a7",
+      "version": "16.0.0",
       "source": "registry",
       "testable": false
     },
     "com.unity.2d.tilemap@1.0.0": {
       "name": "com.unity.2d.tilemap",
       "displayName": "2D Tilemap Editor",
-      "resolvedPath": "D:\\Github\\Little-white\\Library\\PackageCache\\com.unity.2d.tilemap@aa5f5491174d",
-      "fingerprint": "aa5f5491174d692ae7c6327102931ff1f46f7d2a",
-      "editorCompatibility": "2019.2.0a1",
+      "resolvedPath": "C:\\Users\\Bonifácio\\Documents\\GitHub\\Little-white\\Library\\PackageCache\\com.unity.2d.tilemap@4a51245c030d",
+      "fingerprint": "4a51245c030d41ab8043c4e1671919d8a12f4a09",
       "version": "1.0.0",
       "source": "builtin",
       "testable": false
     },
-    "com.unity.2d.tilemap.extras@5.0.1": {
+    "com.unity.2d.tilemap.extras@9.0.1": {
       "name": "com.unity.2d.tilemap.extras",
       "displayName": "2D Tilemap Extras",
-      "resolvedPath": "D:\\Github\\Little-white\\Library\\PackageCache\\com.unity.2d.tilemap.extras@2338d989ff2a",
-      "fingerprint": "2338d989ff2aec99e03da44e42ae2faf1ebc037d",
-      "editorCompatibility": "6000.2.0a10",
-      "version": "5.0.1",
+      "resolvedPath": "C:\\Users\\Bonifácio\\Documents\\GitHub\\Little-white\\Library\\PackageCache\\com.unity.2d.tilemap.extras@9446f3c60919",
+      "fingerprint": "9446f3c609197cd7907ef77556c62aa26a909b11",
+      "editorCompatibility": "6000.6.0a1",
+      "version": "9.0.1",
       "source": "registry",
       "testable": false
     },
-    "com.unity.2d.aseprite@2.0.2": {
+    "com.unity.2d.aseprite@6.0.0": {
       "name": "com.unity.2d.aseprite",
       "displayName": "2D Aseprite Importer",
-      "resolvedPath": "D:\\Github\\Little-white\\Library\\PackageCache\\com.unity.2d.aseprite@dca42b450aa1",
-      "fingerprint": "dca42b450aa1933467340cfd7bce324ddf7b06b2",
-      "editorCompatibility": "6000.2.0a10",
-      "version": "2.0.2",
+      "resolvedPath": "C:\\Users\\Bonifácio\\Documents\\GitHub\\Little-white\\Library\\PackageCache\\com.unity.2d.aseprite@ab909e3e9b5f",
+      "fingerprint": "ab909e3e9b5fc0499b261a0c86d0c633a37f3931",
+      "editorCompatibility": "6000.6.0a6",
+      "version": "6.0.0",
       "source": "registry",
       "testable": false
     },
-    "com.unity.splines@2.8.2": {
+    "com.unity.2d.tooling@4.0.1": {
+      "name": "com.unity.2d.tooling",
+      "displayName": "2D Tooling",
+      "resolvedPath": "C:\\Users\\Bonifácio\\Documents\\GitHub\\Little-white\\Library\\PackageCache\\com.unity.2d.tooling@4e93af4036ee",
+      "fingerprint": "4e93af4036eea692dc0254a16e5868baa132a7ab",
+      "editorCompatibility": "6000.6.0a1",
+      "version": "4.0.1",
+      "source": "registry",
+      "testable": false
+    },
+    "com.unity.splines@2.9.1": {
       "name": "com.unity.splines",
       "displayName": "Splines",
-      "resolvedPath": "D:\\Github\\Little-white\\Library\\PackageCache\\com.unity.splines@1cb7d86fc7ff",
-      "fingerprint": "1cb7d86fc7ffee63824ca302b2b8982178eeea83",
+      "resolvedPath": "C:\\Users\\Bonifácio\\Documents\\GitHub\\Little-white\\Library\\PackageCache\\com.unity.splines@edbe9aefec91",
+      "fingerprint": "edbe9aefec91ff24e12d991794b09acf88afcddd",
       "editorCompatibility": "2022.3.0a1",
-      "version": "2.8.2",
+      "version": "2.9.1",
       "source": "registry",
       "testable": false
     },
-    "com.unity.searcher@4.9.3": {
-      "name": "com.unity.searcher",
-      "displayName": "Searcher",
-      "resolvedPath": "D:\\Github\\Little-white\\Library\\PackageCache\\com.unity.searcher@1e17ce91558d",
-      "fingerprint": "1e17ce91558d1d9127554adc03d275f39a7466a2",
-      "editorCompatibility": "2019.1.0a1",
-      "version": "4.9.3",
-      "source": "registry",
-      "testable": false
-    },
-    "com.unity.burst@1.8.25": {
+    "com.unity.burst@2.0.0": {
       "name": "com.unity.burst",
       "displayName": "Burst",
-      "resolvedPath": "D:\\Github\\Little-white\\Library\\PackageCache\\com.unity.burst@1df634d836b8",
-      "fingerprint": "1df634d836b8106f13dc82401a91b336d615a874",
-      "editorCompatibility": "2021.3.0a1",
-      "version": "1.8.25",
-      "source": "registry",
-      "testable": false
-    },
-    "com.unity.mathematics@1.3.2": {
-      "name": "com.unity.mathematics",
-      "displayName": "Mathematics",
-      "resolvedPath": "D:\\Github\\Little-white\\Library\\PackageCache\\com.unity.mathematics@8017b507cc74",
-      "fingerprint": "8017b507cc74bf0a1dd14b18aa860569f807314d",
-      "editorCompatibility": "2021.3.0a1",
-      "version": "1.3.2",
-      "source": "registry",
-      "testable": false
-    },
-    "com.unity.collections@2.5.7": {
-      "name": "com.unity.collections",
-      "displayName": "Collections",
-      "resolvedPath": "D:\\Github\\Little-white\\Library\\PackageCache\\com.unity.collections@d49facba0036",
-      "fingerprint": "d49facba0036aa0e1508296262f9d93b44d1ab3b",
-      "editorCompatibility": "2022.3.20f1",
-      "version": "2.5.7",
-      "source": "registry",
-      "testable": false
-    },
-    "com.unity.rendering.light-transport@1.0.1": {
-      "name": "com.unity.rendering.light-transport",
-      "displayName": "Unity Light Transport Library",
-      "resolvedPath": "D:\\Github\\Little-white\\Library\\PackageCache\\com.unity.rendering.light-transport@2c9279f90d7c",
-      "fingerprint": "2c9279f90d7c8dfb6e76e3f90b6b3be1cafabfbc",
-      "editorCompatibility": "2023.3.0b1",
-      "version": "1.0.1",
+      "resolvedPath": "C:\\Users\\Bonifácio\\Documents\\GitHub\\Little-white\\Library\\PackageCache\\com.unity.burst@626e66ab421b",
+      "fingerprint": "626e66ab421bf31cfa602bb20675290e2a514b01",
+      "version": "2.0.0",
       "source": "builtin",
       "testable": false
     },
-    "com.unity.2d.common@11.0.1": {
-      "name": "com.unity.2d.common",
-      "displayName": "2D Common",
-      "resolvedPath": "D:\\Github\\Little-white\\Library\\PackageCache\\com.unity.2d.common@dd402daace1b",
-      "fingerprint": "dd402daace1b7dbeb70cb9e7ae044cc4b10f989a",
-      "editorCompatibility": "6000.2.0a9",
-      "version": "11.0.1",
+    "com.unity.dt.app-ui@2.1.11": {
+      "name": "com.unity.dt.app-ui",
+      "displayName": "App UI",
+      "resolvedPath": "C:\\Users\\Bonifácio\\Documents\\GitHub\\Little-white\\Library\\PackageCache\\com.unity.dt.app-ui@cd5609b130ce",
+      "fingerprint": "cd5609b130ce12f7cde8057a06fd6af6db9e52cf",
+      "editorCompatibility": "2021.3.0a1",
+      "version": "2.1.11",
       "source": "registry",
       "testable": false
     },
-    "com.unity.settings-manager@2.1.0": {
-      "name": "com.unity.settings-manager",
-      "displayName": "Settings Manager",
-      "resolvedPath": "D:\\Github\\Little-white\\Library\\PackageCache\\com.unity.settings-manager@41738c275190",
-      "fingerprint": "41738c27519039c335849eb78949382f4d7a3544",
-      "editorCompatibility": "2022.3.0a1",
-      "version": "2.1.0",
+    "com.unity.collections@6.6.0": {
+      "name": "com.unity.collections",
+      "displayName": "Collections",
+      "resolvedPath": "C:\\Users\\Bonifácio\\Documents\\GitHub\\Little-white\\Library\\PackageCache\\com.unity.collections@10fff0607388",
+      "fingerprint": "10fff0607388aeb98b314cf1183d493c1e67b9ef",
+      "version": "6.6.0",
+      "source": "builtin",
+      "testable": false
+    },
+    "com.unity.nuget.newtonsoft-json@3.2.2": {
+      "name": "com.unity.nuget.newtonsoft-json",
+      "displayName": "Newtonsoft Json",
+      "resolvedPath": "C:\\Users\\Bonifácio\\Documents\\GitHub\\Little-white\\Library\\PackageCache\\com.unity.nuget.newtonsoft-json@4dfd81071c64",
+      "fingerprint": "4dfd81071c6475bb9c114f920bfb4e3fc5e28c6a",
+      "editorCompatibility": "2018.4.0a1",
+      "version": "3.2.2",
       "source": "registry",
       "testable": false
     },
-    "com.unity.nuget.mono-cecil@1.11.5": {
+    "com.unity.mathematics@1.4.0": {
+      "name": "com.unity.mathematics",
+      "displayName": "Mathematics",
+      "resolvedPath": "C:\\Users\\Bonifácio\\Documents\\GitHub\\Little-white\\Library\\PackageCache\\com.unity.mathematics@8306a64d0cd6",
+      "fingerprint": "8306a64d0cd683e2e50ce0d909c1f82e70f75669",
+      "version": "1.4.0",
+      "source": "builtin",
+      "testable": false
+    },
+    "com.unity.nuget.mono-cecil@1.11.6": {
       "name": "com.unity.nuget.mono-cecil",
       "displayName": "Mono Cecil",
-      "resolvedPath": "D:\\Github\\Little-white\\Library\\PackageCache\\com.unity.nuget.mono-cecil@d78732e851eb",
-      "fingerprint": "d78732e851eb42273c8e4d97993d3a94b207e570",
+      "resolvedPath": "C:\\Users\\Bonifácio\\Documents\\GitHub\\Little-white\\Library\\PackageCache\\com.unity.nuget.mono-cecil@ecb9724e46ff",
+      "fingerprint": "ecb9724e46fff855c46a4f37f0a3377a3cfffc06",
       "editorCompatibility": "2019.4.0a1",
-      "version": "1.11.5",
+      "version": "1.11.6",
       "source": "registry",
       "testable": false
     },
-    "com.unity.test-framework.performance@3.2.0": {
+    "com.unity.searcher@4.9.5": {
+      "name": "com.unity.searcher",
+      "displayName": "Searcher",
+      "resolvedPath": "C:\\Users\\Bonifácio\\Documents\\GitHub\\Little-white\\Library\\PackageCache\\com.unity.searcher@a463122f2c00",
+      "fingerprint": "a463122f2c00f83398f41790942a0793431e70ea",
+      "editorCompatibility": "6000.0.0a1",
+      "version": "4.9.5",
+      "source": "registry",
+      "testable": false
+    },
+    "com.unity.graph-authoring@1.0.0": {
+      "name": "com.unity.graph-authoring",
+      "displayName": "Graph Authoring",
+      "resolvedPath": "C:\\Users\\Bonifácio\\Documents\\GitHub\\Little-white\\Library\\PackageCache\\com.unity.graph-authoring@cfd2588851ee",
+      "fingerprint": "cfd2588851ee248c7989396b0917e843c54c1c6d",
+      "version": "1.0.0",
+      "source": "builtin",
+      "testable": false
+    },
+    "com.unity.profiling.core@1.0.3": {
+      "name": "com.unity.profiling.core",
+      "displayName": "Unity Profiling Core API",
+      "resolvedPath": "C:\\Users\\Bonifácio\\Documents\\GitHub\\Little-white\\Library\\PackageCache\\com.unity.profiling.core@8a49f7027d06",
+      "fingerprint": "8a49f7027d0618e2cb86aa9e4ed5fb4392e8121a",
+      "editorCompatibility": "2020.1.0a1",
+      "version": "1.0.3",
+      "source": "registry",
+      "testable": false
+    },
+    "com.unity.2d.common@15.0.0": {
+      "name": "com.unity.2d.common",
+      "displayName": "2D Common",
+      "resolvedPath": "C:\\Users\\Bonifácio\\Documents\\GitHub\\Little-white\\Library\\PackageCache\\com.unity.2d.common@b779c433ed47",
+      "fingerprint": "b779c433ed47e1d0311603b4e9f30cdcb66e5628",
+      "editorCompatibility": "6000.6.0a1",
+      "version": "15.0.0",
+      "source": "registry",
+      "testable": false
+    },
+    "com.unity.settings-manager@2.1.1": {
+      "name": "com.unity.settings-manager",
+      "displayName": "Settings Manager",
+      "resolvedPath": "C:\\Users\\Bonifácio\\Documents\\GitHub\\Little-white\\Library\\PackageCache\\com.unity.settings-manager@0b8638c5ce86",
+      "fingerprint": "0b8638c5ce86009d785da17b17aaf629047f64ce",
+      "editorCompatibility": "2022.3.0a1",
+      "version": "2.1.1",
+      "source": "registry",
+      "testable": false
+    },
+    "com.unity.test-framework.performance@6.6.0": {
       "name": "com.unity.test-framework.performance",
       "displayName": "Performance testing API",
-      "resolvedPath": "D:\\Github\\Little-white\\Library\\PackageCache\\com.unity.test-framework.performance@0840f58e4562",
-      "fingerprint": "0840f58e45624f7677679a0f8b6a5137689e607f",
-      "editorCompatibility": "2020.3.0a1",
-      "version": "3.2.0",
-      "source": "registry",
+      "resolvedPath": "C:\\Users\\Bonifácio\\Documents\\GitHub\\Little-white\\Library\\PackageCache\\com.unity.test-framework.performance@b6023decb532",
+      "fingerprint": "b6023decb532a570b0df99e618cb20b0ba6198ba",
+      "version": "6.6.0",
+      "source": "builtin",
       "testable": false
     }
   }
