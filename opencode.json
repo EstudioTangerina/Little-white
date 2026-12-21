@@ -1,0 +1,12 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  "mcp": {
+    "servers": {
+      "unityMCP": {
+        "type": "local",
+        "command": ["mcp-for-unity.exe", "--transport", "stdio"],
+        "protocol": "legacy"
+      }
+    }
+  }
+}

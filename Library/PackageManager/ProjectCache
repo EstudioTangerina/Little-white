@@ -5,16 +5,16 @@ m_ProjectFiles:
     m_ContentTrackingEnabled: 1
     m_ModificationDate:
       serializedVersion: 2
-      ticks: 639320184289375084
-    m_Hash: 4115460382
+      ticks: 639334048573078123
+    m_Hash: 3814679734
   m_LockFileStatus:
     m_FilePath: "C:/Users/Bonif\xE1cio/Documents/GitHub/Little-white/Packages/packages-lock.json"
     m_PathExists: 1
     m_ContentTrackingEnabled: 1
     m_ModificationDate:
       serializedVersion: 2
-      ticks: 639320184289500800
-    m_Hash: 1853131085
+      ticks: 639334048573113251
+    m_Hash: 717328882
 m_EmbeddedPackageManifests:
   m_ManifestsStatus: {}
 m_LocalPackages:
@@ -22,6 +22,155 @@ m_LocalPackages:
 m_ProjectPath: "C:/Users/Bonif\xE1cio/Documents/GitHub/Little-white/Packages"
 m_EditorVersion: 6000.6.3f1 (45d8eee7de74)
 m_ResolvedPackages:
+- packageId: com.coplaydev.unity-mcp@https://github.com/CoplayDev/unity-mcp.git?path=/MCPForUnity#main
+  testable: 0
+  isDirectDependency: 1
+  isInstalled: 1
+  version: 10.3.0
+  source: 5
+  resolvedPath: "C:\\Users\\Bonif\xE1cio\\Documents\\GitHub\\Little-white\\Library\\PackageCache\\com.coplaydev.unity-mcp@4384f8b518e8"
+  assetPath: Packages/com.coplaydev.unity-mcp
+  name: com.coplaydev.unity-mcp
+  displayName: MCP for Unity
+  author:
+    name: Coplay
+    email: support@coplay.dev
+    url: https://coplay.dev
+  category: 
+  type: 
+  description: 'A bridge that connects AI assistants to Unity via the MCP (Model Context Protocol). Allows AI clients like Claude Code, Cursor, and VSCode to directly control your Unity Editor for enhanced development workflows.
+
+
+    Features automated setup wizard, cross-platform support, and seamless integration with popular AI development tools.
+
+
+    Join Our Discord: https://discord.gg/y4p8KfzrN4'
+  errors: []
+  versions:
+    all: []
+    compatible: []
+    recommended: 
+    deprecated: []
+  dependencies:
+  - name: com.unity.modules.animation
+    version: 1.0.0
+  - name: com.unity.modules.imageconversion
+    version: 1.0.0
+  - name: com.unity.modules.physics
+    version: 1.0.0
+  - name: com.unity.modules.physics2d
+    version: 1.0.0
+  - name: com.unity.modules.uielements
+    version: 1.0.0
+  - name: com.unity.modules.screencapture
+    version: 1.0.0
+  - name: com.unity.modules.unitywebrequest
+    version: 1.0.0
+  - name: com.unity.nuget.newtonsoft-json
+    version: 3.0.2
+  - name: com.unity.test-framework
+    version: 1.1.31
+  resolvedDependencies:
+  - name: com.unity.modules.animation
+    version: 1.0.0
+  - name: com.unity.modules.imageconversion
+    version: 1.0.0
+  - name: com.unity.modules.physics
+    version: 1.0.0
+  - name: com.unity.modules.physics2d
+    version: 1.0.0
+  - name: com.unity.modules.physicscore2d
+    version: 1.0.0
+  - name: com.unity.modules.uielements
+    version: 1.0.0
+  - name: com.unity.modules.ui
+    version: 1.0.0
+  - name: com.unity.modules.imgui
+    version: 1.0.0
+  - name: com.unity.modules.jsonserialize
+    version: 1.0.0
+  - name: com.unity.modules.hierarchycore
+    version: 1.0.0
+  - name: com.unity.modules.screencapture
+    version: 1.0.0
+  - name: com.unity.modules.unitywebrequest
+    version: 1.0.0
+  - name: com.unity.nuget.newtonsoft-json
+    version: 3.2.2
+  - name: com.unity.test-framework
+    version: 1.8.0
+  - name: com.unity.ext.nunit
+    version: 2.1.0
+  keywords:
+  - unity
+  - ai
+  - llm
+  - mcp
+  - model-context-protocol
+  - mcp-server
+  - mcp-client
+  registry:
+    id: main
+    name: 
+    url: https://packages.unity.com
+    scopes: []
+    isDefault: 1
+    isUnityRegistry: 1
+    capabilities: 7
+    configSource: 0
+    compliance:
+      status: 0
+      violations: []
+  hideInEditor: 1
+  entitlements:
+    licensingModel: 0
+  isAssetStorePackage: 0
+  datePublishedTicks: 0
+  documentationUrl: https://github.com/CoplayDev/unity-mcp
+  hasRepository: 0
+  repository:
+    type: 
+    url: 
+    revision: 
+    path: 
+  unityLifecycle:
+    version: 
+    nextVersion: 
+    recommendedVersion: 
+    isDeprecated: 0
+    deprecationMessage: 
+    isDiscoverable: 0
+  isDeprecated: 0
+  deprecationMessage: 
+  git:
+    hash: 81542a7e86292b5c4c21b1782c5af23b567f45ce
+    revision: main
+  upmReserved: 
+  signature:
+    status: 0
+    reason: 
+    attestation:
+      format: 
+      publishingChannel: 
+      entitlementKeys: []
+      ownerOrgName: 
+      ownerOrgId: 
+      publisherName: 
+      artifactType: 0
+    errorCode: 
+  assetStore:
+    productId: 
+  fingerprint: 4384f8b518e800f4b81e57aa26e0ed2b464e7638
+  editorCompatibility:
+    compatibilityLevel: 0
+    minimumPackageVersion: 
+    minimumUnityVersion: 2021.3
+  compliance:
+    status: 0
+    violation:
+      scopePatternExpression: 
+      message: 
+      readMoreLink: 
 - packageId: com.unity.ai.assistant@2.23.0-pre.1
   testable: 0
   isDirectDependency: 1
@@ -110,6 +259,7 @@ m_ResolvedPackages:
     - 2.22.0-pre.1
     - 2.22.0-pre.2
     - 2.23.0-pre.1
+    - 2.23.0-pre.2
     compatible:
     - 1.0.0-pre.2
     - 1.0.0-pre.3
@@ -166,7 +316,8 @@ m_ResolvedPackages:
     - 2.22.0-pre.1
     - 2.22.0-pre.2
     - 2.23.0-pre.1
-    recommended: 2.23.0-pre.1
+    - 2.23.0-pre.2
+    recommended: 2.23.0-pre.2
     deprecated: []
   dependencies:
   - name: com.unity.2d.sprite
@@ -234,7 +385,7 @@ m_ResolvedPackages:
   unityLifecycle:
     version: 
     nextVersion: 
-    recommendedVersion: 2.23.0-pre.1
+    recommendedVersion: 2.23.0-pre.2
     isDeprecated: 0
     deprecationMessage: 
     isDiscoverable: 1
@@ -980,12 +1131,16 @@ m_ResolvedPackages:
     - 3.0.40
     - 3.1.0
     - 3.1.1
+    - 3.1.2
+    - 3.1.3
     compatible:
     - 3.0.38
     - 3.0.39
     - 3.0.40
     - 3.1.0
     - 3.1.1
+    - 3.1.2
+    - 3.1.3
     recommended: 3.0.40
     deprecated:
     - 3.0.37
@@ -1108,12 +1263,14 @@ m_ResolvedPackages:
     - 2.0.27
     - 2.0.28
     - 2.0.29
+    - 2.0.30
     compatible:
     - 2.0.26
     - 2.0.27
     - 2.0.28
     - 2.0.29
-    recommended: 2.0.29
+    - 2.0.30
+    recommended: 2.0.30
     deprecated: []
   dependencies:
   - name: com.unity.test-framework
@@ -2003,6 +2160,9 @@ m_ResolvedPackages:
     - 1.9.12
     - 1.9.13
     - 2.0.0-exp.1
+    - 2.0.0-exp.2
+    - 2.0.0-pre.1
+    - 2.0.0-pre.2
     compatible:
     - 1.9.12
     - 1.9.13
@@ -8156,10 +8316,15 @@ m_ResolvedPackages:
     - 2.3.1
     - 2.3.2
     - 2.3.3
+    - 2.3.4
     - 3.0.0-pre.1
     - 3.0.0-pre.2
     - 3.0.0-pre.3
     - 3.0.0-pre.4
+    - 3.0.0
+    - 3.0.1
+    - 4.0.0-pre.1
+    - 4.0.0-pre.3
     compatible:
     - 2.1.11
     - 2.1.12
@@ -8190,10 +8355,13 @@ m_ResolvedPackages:
     - 2.3.1
     - 2.3.2
     - 2.3.3
+    - 2.3.4
     - 3.0.0-pre.1
     - 3.0.0-pre.2
     - 3.0.0-pre.3
     - 3.0.0-pre.4
+    - 3.0.0
+    - 3.0.1
     recommended: 2.1.16
     deprecated: []
   dependencies:
