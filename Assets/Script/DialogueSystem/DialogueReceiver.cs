@@ -1,4 +1,4 @@
-// Arquivo: DialogueReceiver.cs
+﻿// Arquivo: DialogueReceiver.cs
 // (VERSÃO COMPLETA com Áudio + Indicador de "Próximo")
 
 using UnityEngine;
@@ -23,8 +23,9 @@ public class DialogueReceiver : MonoBehaviour
     public RectTransform dialogueBoxTransform;
     public GameObject nextIndicator; // Arraste a sua Seta/Ícone para aqui
     
-    [Header("Configurações de Input")]
+        [Header("Configurações de Input")]
     public KeyCode continueKey = KeyCode.Space;
+    public KeyCode revealFullTextKey = KeyCode.Escape; // mostra o texto completo imediatamente
 
     [Header("Configurações de Áudio")]
     public AudioSource dialogueAudioSource; 
@@ -63,24 +64,27 @@ public class DialogueReceiver : MonoBehaviour
 
     private void Update()
     {
-        if (!isDialogueActive || dialogueText == null || !dialogueText.gameObject.activeInHierarchy || dialogueText.textInfo == null)
+        if (!isDialogueActive || dialogueText == null || !dialogueText.gameObject.activeInHierarchy)
             return;
-        
-        var textInfo = dialogueText.textInfo;
 
-        if (textInfo.linkInfo == null || textInfo.linkInfo.Length == 0)
+        var textInfo = dialogueText.textInfo;
+        if (textInfo == null || textInfo.linkCount == 0)
+            return;
+
+        // Regera a malha limpa a cada frame antes de aplicar efeitos.
+        // Isso evita "vazar" efeito entre falas e evita artefatos quando o texto quebra linha / auto-size ajusta.
+        dialogueText.ForceMeshUpdate();
+        textInfo = dialogueText.textInfo;
+        if (textInfo == null || textInfo.linkCount == 0)
+            return;
+
+        for (int i = 0; i < textInfo.linkCount; i++)
         {
-            if (_defaultShakeVertices.Count > 0)
-            {
-                RestoreAllVertices();
-            }
-            return; 
+            Animate(textInfo, textInfo.linkInfo[i]);
         }
-        
-        foreach (var link in dialogueText.textInfo.linkInfo)
-        {
-            Animate(textInfo, link);
-        }
+
+        // aplica vértices modificados de uma vez (estável com quebra de linha)
+        dialogueText.UpdateVertexData(TMP_VertexDataUpdateFlags.Vertices);
         _frameCount++;
     }
     
@@ -103,7 +107,10 @@ public class DialogueReceiver : MonoBehaviour
         // Esconde o indicador no início de cada linha
         if (nextIndicator != null) nextIndicator.SetActive(false);
         
+        // Limpa animação/estado da linha anterior (evita "vazar" shake/wave)
+        _frameCount = 0;
         RestoreAllVertices();
+        _defaultShakeVertices.Clear();
         dialogueText.text = string.Empty;
         dialogueText.ForceMeshUpdate(true); 
 
@@ -113,6 +120,8 @@ public class DialogueReceiver : MonoBehaviour
         dialogueText.text = line.text;
         Parse();
         dialogueText.ForceMeshUpdate(true); 
+        // Captura base limpa após o parse (importante para shake não bugar em quebra de linha)
+        _defaultShakeVertices.Clear();
 
         // Define Cor e Som
         dialogueText.color = GetColorForCharacter(line.character);
@@ -135,6 +144,15 @@ public class DialogueReceiver : MonoBehaviour
 
         while (counter <= totalVisibleCharacters)
         {
+            // Revela o texto completo da linha atual imediatamente (sem pular a cutscene)
+            if (Input.GetKeyDown(continueKey) || Input.GetKeyDown(revealFullTextKey))
+            {
+                dialogueText.maxVisibleCharacters = totalVisibleCharacters;
+                // espera soltar/evita consumir o mesmo clique no avanço
+                yield return null;
+                break;
+            }
+
             dialogueText.maxVisibleCharacters = counter;
             
             // Toca o som (lógica de áudio)
@@ -268,62 +286,61 @@ public class DialogueReceiver : MonoBehaviour
 
     private void Animate(TMP_TextInfo textInfo, TMP_LinkInfo link)
     {
-        var type = link.GetLinkID();
-        var start = link.linkTextfirstCharacterIndex;
-        var end = link.linkTextfirstCharacterIndex + link.linkTextLength;
-        for (var i = start; i < end; i++)
+        switch (link.GetLinkID())
         {
-            if (i >= dialogueText.maxVisibleCharacters) break;
-            if (!textInfo.characterInfo[i].isVisible) continue;
-
-            var materialIndex = textInfo.characterInfo[i].materialReferenceIndex;
-            var vertexIndex = textInfo.characterInfo[i].vertexIndex;
-            var destinationVertices = textInfo.meshInfo[materialIndex].vertices;
-
-            if (type == "wave")
+            case "wave":
             {
-                Wave(destinationVertices, vertexIndex);
+                for (var i = link.linkTextfirstCharacterIndex; i < link.linkTextfirstCharacterIndex + link.linkTextLength; i++)
+                {
+                    if (i < 0 || i >= textInfo.characterCount) continue;
+                    var charInfo = textInfo.characterInfo[i];
+                    if (!charInfo.isVisible || charInfo.character == '\n' || charInfo.character == '\r') continue;
+
+                    var materialIndex = charInfo.materialReferenceIndex;
+                    if (materialIndex >= textInfo.meshInfo.Length) continue;
+
+                    var vertexIndex = charInfo.vertexIndex;
+                    var destinationVertices = textInfo.meshInfo[materialIndex].vertices;
+
+                    // Base vem do mesh já limpo (ForceMeshUpdate no Update), então não acumula.
+                    // Um único offset por caractere (não por vértice) para não deformar na quebra de linha.
+                    float wave = Mathf.Sin((Time.time * 8f) + (charInfo.index * 0.6f)) * (WaveAmount * 10f);
+                    Vector3 offset = new Vector3(0f, wave, 0f);
+                    for (byte corner = 0; corner < 4; corner++)
+                    {
+                        destinationVertices[vertexIndex + corner] = destinationVertices[vertexIndex + corner] + offset;
+                    }
+                }
+                break;
             }
-            else if (type.Contains("shake"))
+            case string shake when shake.StartsWith("shake"):
             {
-                Shake(destinationVertices, vertexIndex, ShakeAmount(type));
+                var amount = ShakeAmount(shake);
+
+                for (var i = link.linkTextfirstCharacterIndex; i < link.linkTextfirstCharacterIndex + link.linkTextLength; i++)
+                {
+                    if (i < 0 || i >= textInfo.characterCount) continue;
+                    var charInfo = textInfo.characterInfo[i];
+                    if (!charInfo.isVisible || charInfo.character == '\n' || charInfo.character == '\r') continue;
+
+                    var materialIndex = charInfo.materialReferenceIndex;
+                    if (materialIndex >= textInfo.meshInfo.Length) continue;
+
+                    var vertexIndex = charInfo.vertexIndex;
+                    var destinationVertices = textInfo.meshInfo[materialIndex].vertices;
+
+                    // Um único offset por caractere (não por vértice) para não deformar/quebrar o glifo.
+                    Vector3 offset = ShakeVector(amount);
+                    for (byte corner = 0; corner < 4; corner++)
+                    {
+                        destinationVertices[vertexIndex + corner] = destinationVertices[vertexIndex + corner] + offset;
+                    }
+                }
+                break;
             }
-            
-            textInfo.meshInfo[materialIndex].mesh.vertices = destinationVertices;
-            dialogueText.UpdateGeometry(textInfo.meshInfo[materialIndex].mesh, materialIndex);
         }
     }
-    
-    private void Wave(IList<Vector3> destinationVertices, int vertexIndex)
-    {
-        for (byte corner = 0; corner < 4; corner++)
-        {
-            var offset = WaveVector(WaveAmount, _frameCount * WaveSpeed + destinationVertices[vertexIndex + corner].x / WaveSeparation);
-            destinationVertices[vertexIndex + corner] += offset;
-        }
-    }
-    
-    private void Shake(IList<Vector3> destinationVertices, int vertexIndex, float shakeAmount)
-    {
-        if (!_defaultShakeVertices.ContainsKey(vertexIndex))
-        {
-            var originalVerts = new Vector3[4];
-            for (byte corner = 0; corner < 4; corner++)
-            {
-                originalVerts[corner] = destinationVertices[vertexIndex + corner];
-            }
-            _defaultShakeVertices.Add(vertexIndex, originalVerts);
-        }
 
-        var offset = ShakeVector(shakeAmount);
-        
-        var defaults = _defaultShakeVertices[vertexIndex];
-        for (byte corner = 0; corner < 4; corner++)
-        {
-            destinationVertices[vertexIndex + corner] = defaults[corner] + offset;
-        }
-    }
-    
     private void RestoreAllVertices()
     {
         if (dialogueText.textInfo == null || _defaultShakeVertices.Count == 0) return;
