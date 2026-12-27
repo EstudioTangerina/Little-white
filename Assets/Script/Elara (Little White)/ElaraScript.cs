@@ -19,6 +19,23 @@ public class ElaraScript : MonoBehaviour
 
     public GameObject InstructionsPanel;
 
+    public Vector2 MoveInput
+    {
+        get { return _moveInput; }
+    }
+
+    public void ResetMoveInput()
+    {
+        _moveInput = Vector2.zero;
+        if (_animator != null)
+        {
+            _animator.SetFloat("Speed", 0f);
+            _animator.SetFloat("Horizontal", 0f);
+            _animator.SetFloat("Vertical", 0f);
+            _animator.SetBool("Running", false);
+        }
+    }
+
     private void Awake()
     {
         _rigidbody = GetComponent<Rigidbody2D>();

@@ -79,6 +79,7 @@
     <Compile Include="Assets\TextMesh Pro\Examples &amp; Extras\Scripts\ChatController.cs" />
     <Compile Include="Assets\TextMesh Pro\Examples &amp; Extras\Scripts\TMP_FrameRateCounter.cs" />
     <Compile Include="Assets\Script\TimelineTalk\MensageBehaviour.cs" />
+    <Compile Include="Assets\Script\StairTransition.cs" />
     <Compile Include="Assets\Script\Elara (Little White)\ElaraOcclusion.cs" />
     <Compile Include="Assets\Script\TimelineTalk\MensageMixerBehaviour.cs" />
     <Compile Include="Assets\TextMesh Pro\Examples &amp; Extras\Scripts\ObjectSpin.cs" />
@@ -89,6 +90,7 @@
     <Compile Include="Assets\Script\TimelineTalk\MensageClip.cs" />
     <Compile Include="Assets\Script\DialogueSystem\CharacterID.cs" />
     <Compile Include="Assets\TextMesh Pro\Examples &amp; Extras\Scripts\EnvMapAnimator.cs" />
+    <Compile Include="Assets\Script\CutsceneDespertar.cs" />
     <Compile Include="Assets\TextMesh Pro\Examples &amp; Extras\Scripts\TMP_TextSelector_A.cs" />
     <Compile Include="Assets\Script\DialogueSystem\DialogueReceiver.cs" />
     <Compile Include="Assets\Script\CutsceneTeste02.cs" />
@@ -101,6 +103,8 @@
     <Compile Include="Assets\Script\DialogueSystem\DialoguePlayableAsset.cs" />
     <Compile Include="Assets\Script\CloudMoviment.cs" />
     <Compile Include="Assets\TextMesh Pro\Examples &amp; Extras\Scripts\TMP_TextInfoDebugTool.cs" />
+    <Compile Include="Assets\Script\CameraFollowElara.cs" />
+    <Compile Include="Assets\Script\ElaraHouseOcclusion.cs" />
     <Compile Include="Assets\TextMesh Pro\Examples &amp; Extras\Scripts\TMP_DigitValidator.cs" />
     <Compile Include="Assets\Script\DialogueSystem\DialoguePlayableBehaviour.cs" />
     <Compile Include="Assets\TextMesh Pro\Examples &amp; Extras\Scripts\Benchmark01.cs" />
