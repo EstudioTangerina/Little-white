@@ -1,5 +1,6 @@
 ﻿using UnityEngine;
 using UnityEngine.UI;
+using UnityEngine.SceneManagement;
 using DG.Tweening;
 using TMPro;
 using System.Collections;
@@ -72,6 +73,10 @@ public class CutsceneTeste02 : MonoBehaviour
     public TextMeshProUGUI hintText;
     public bool allowRestart = true;
     public KeyCode restartKey = KeyCode.R;
+
+    [Header("Cena seguinte")]
+    public string nextSceneName = "Casa da Silvia";
+    public float nextSceneDelay = 0.2f;
 
     private const string HintPlaying = "R: reiniciar cutscene";
     private const string HintDialogue = "ESPAÇO: mostrar tudo / avançar   ·   R: reiniciar";
@@ -427,6 +432,21 @@ public class CutsceneTeste02 : MonoBehaviour
             DialogueLine line = dialogueLines[i];
             yield return StartCoroutine(dialogueReceiver.DisplayString(line, secondsBetweenCharacters));
             yield return StartCoroutine(dialogueReceiver.WaitForPlayerInput());
+        }
+
+        if (dialogueReceiver != null) dialogueReceiver.StopDialogueAnimation();
+        if (dialogueGroup != null)
+        {
+            dialogueGroup.alpha = 0f;
+            dialogueGroup.blocksRaycasts = false;
+        }
+
+        if (!string.IsNullOrEmpty(nextSceneName))
+        {
+            if (nextSceneDelay > 0f)
+                yield return new WaitForSeconds(nextSceneDelay);
+            SceneManager.LoadScene(nextSceneName);
+            yield break;
         }
 
         EndCutscene();
